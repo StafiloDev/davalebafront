@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js" defer></script>
+<body>
+  <div class="wrap">
+  <h1 class="page-title">TODO LIST</h1>
+
+  <div class="toolbar">
+    <div class="searchbox">
+      <input id="searchInput" class="searchInput" placeholder="Search note..." />
+      <span class="searchIcon" aria-hidden="true"></span>
+    </div>
+
+    <select id="filterSelect" class="filterSelect" aria-label="filter">
+      <option value="all">ALL</option>
+      <option value="complete">Complete</option>
+      <option value="incomplete">Incomplete</option>
+    </select>
+
+    <button id="themeBtn" class="themeBtn" aria-label="theme">
+      <span id="themeGlyph">☾</span>
+    </button>
+<div id="emptyState" class="emptyState">
+  <img
+    class="emptyArt"
+    src="./assets/Detective-check-footprint%201.png"
+    alt="Empty notes illustration"
+  />
+  <div class="emptyText">Empty...</div>
+</div>
+<ul id="notesList" class="notes"></ul>
+
+  <button id="addBtn" class="fab" aria-label="add">+</button>
+  
+  <div id="overlay" class="overlay isHidden">
+    <div class="modal">
+      <div class="modalTitle">NEW NOTE</div>
+
+      <input id="noteInput" class="modalInput" placeholder="Input your note..." />
+
+      <div class="modalActions">
+        <button id="cancelBtn" class="btn cancel">CANCEL</button>
+        <button id="applyBtn" class="btn apply">APPLY</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
+
